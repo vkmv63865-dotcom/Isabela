@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Isa!</title>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+  body {
+    background: linear-gradient(135deg, #a0c4ff, #6699ff);
+    font-family: 'Patrick Hand', cursive;
+    color: #4d0039;
+    padding: 50px;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 0 auto;
+    position: relative;
+    text-align: left;
+    font-size: 1.1em;
+    overflow-x: hidden;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #ff0066;
+    margin-bottom: 30px;
+  }
+
+  p {
+    margin-bottom: 20px;
+    white-space: pre-wrap;
+    font-size: 1.1em;
+  }
+
+  .signature {
+    margin-top: 40px;
+    font-size: 1.1em;
+    text-align: right;
+  }
+
+  /* Floating hearts and balloons */
+  .floating {
+    position: fixed;
+    font-size: 2em;
+    animation: float 6s ease-in-out infinite alternate;
+    opacity: 0.8;
+  }
+  .heart1 { left: 0; top: 50px; animation-duration: 5s; }
+  .heart2 { right: 0; top: 150px; animation-duration: 7s; }
+  .heart3 { left: 20px; bottom: 200px; animation-duration: 6s; }
+  .heart4 { right: 30px; bottom: 100px; animation-duration: 8s; }
+  .balloon1 { left: 100px; top: 300px; animation-duration: 9s; }
+  .balloon2 { right: 120px; top: 250px; animation-duration: 10s; }
+
+  @keyframes float {
+    0% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-25px) rotate(10deg); }
+    100% { transform: translateY(0) rotate(-10deg); }
+  }
+
+  /* Confetti */
+  .confetti {
+    position: fixed;
+    width: 5px;
+    height: 5px;
+    top: -10px;
+    z-index: 9999;
+    opacity: 0.9;
+    border-radius: 2px;
+    animation-name: fallZig;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+  }
+
+  @keyframes fallZig {
+    0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 1; }
+    25% { transform: translateY(25vh) translateX(5px) rotate(45deg); }
+    50% { transform: translateY(50vh) translateX(-5px) rotate(90deg); }
+    75% { transform: translateY(75vh) translateX(5px) rotate(135deg); }
+    100% { transform: translateY(100vh) translateX(0) rotate(180deg); opacity: 0; }
+  }
+
+  /* Sparkles */
+  .sparkle {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    z-index: 9998;
+    animation: twinkle 2s infinite alternate;
+  }
+
+  @keyframes twinkle {
+    0% {opacity:0.2;}
+    50% {opacity:1;}
+    100% {opacity:0.2;}
+  }
+
+</style>
+</head>
+<body>
+
+<!-- Floating hearts and balloons -->
+<div class="floating heart1">💖</div>
+<div class="floating heart2">❤️</div>
+<div class="floating heart3">💗</div>
+<div class="floating heart4">💓</div>
+<div class="floating balloon1">🎈</div>
+<div class="floating balloon2">🎉</div>
+
+<h1>Happy Birthday Isa!</h1>
+
+<p>
+My one and only homegirl, 
+
+I just want to take a moment to say how much you mean to me. We’ve been through so much together, we’ve had a lot of ups, a little bit of downs, late night talks, and even when issues came up it only just made our bond stronger and closer. Even though I’ve only known you for a year now, it feels like I’ve known you forever. All the memories we made together will always be cherished and I can not wait to continue to create ever longing memories together. You are so beautiful inside and out, and you deserve, not just the Earth but the universe. You’ve come through so many obstacles in your life and you are so strong. I am so proud and fortunate enough to call you my best friend. Meeting you was one of the luckiest times of my life. Our classes with Physics and Math did us god’s work. I’m so glad Ms. Lee and Ms. Lau brought us together. We had our fair share of beef with them but in the end something special and extraordinary came out of it, which is us. Our school days will forever be a core memory to me. We have to continue to make more this year. On your birthday, I just want you to know how grateful and fortunate I am to have you in my life. You’ve made my life brighter in more ways than you can imagine. Even more than I can count; I’m most thankful for how strong our friendship is. Those NT rumours and dumb shit will never come between us, and I am forever thankful for that. Your loyalty can not be bought, but earned, and I really am so fortunate you chose me to be your homeboy that you can count on. I know for sure we’ll keep creating memories, more crazy laughing, and more adventures. You deserve all the love there is to give, and do NOT ever settle for less. Remember, just because it was the best you’ve ever had, doesn’t mean that it’ll be the best you will ever get. I wish you success in the world, and I will cheer you on. Thank you for being YOU, I love you so much kiddo. I can't wait to watch you thrive in life.
+</p>
+
+<div class="signature">
+Love, your forever (and best) homeboy
+</div>
+
+<script>
+  // Confetti
+  const colors = ['#ff4da6','#ffcc00','#33ff99','#66ccff','#ff6666'];
+  for(let i=0;i<50;i++){
+    const confetti = document.createElement('div');
+    confetti.classList.add('confetti');
+    confetti.style.left = Math.random()*window.innerWidth + 'px';
+    confetti.style.backgroundColor = colors[Math.floor(Math.random()*colors.length)];
+    const size = 3 + Math.random()*5;
+    confetti.style.width = size + 'px';
+    confetti.style.height = size + 'px';
+    confetti.style.animationDuration = 5 + Math.random()*7 + 's';
+    confetti.style.animationDelay = Math.random()*5 + 's';
+    document.body.appendChild(confetti);
+  }
+
+  // Sparkles
+  for(let i=0;i<40;i++){
+    const sparkle = document.createElement('div');
+    sparkle.classList.add('sparkle');
+    sparkle.style.left = Math.random()*window.innerWidth + 'px';
+    sparkle.style.top = Math.random()*window.innerHeight + 'px';
+    sparkle.style.width = 2 + Math.random()*3 + 'px';
+    sparkle.style.height = sparkle.style.width;
+    sparkle.style.animationDuration = 1 + Math.random()*2 + 's';
+    sparkle.style.animationDelay = Math.random()*2 + 's';
+    document.body.appendChild(sparkle);
+  }
+</script>
+
+</body>
+</html>
+
+
+
